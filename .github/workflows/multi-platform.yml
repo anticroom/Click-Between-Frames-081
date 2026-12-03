@@ -73,7 +73,8 @@ jobs:
         with:
           combine: true
           target: ${{ matrix.config.target }}
-          sdk: v5.3.0
+          sdk: v5.11.2
+          bindings-ref: 4e6c6d24b09502337f22c9db2aadb371fe7ee8ba
 
   package:
     name: Package builds
